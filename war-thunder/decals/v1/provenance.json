@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-04",
+  "items": [
+    {
+      "id": "back_04",
+      "source": "https://dldata-aws.warthunder.com/production/ob/vzrjfzzufu44wu5silu64xkn46cdtf-diva.ddsx",
+      "sourceBytes": 107168,
+      "sourceSha1": "706b98a4b9cd0b4e72d4ec90ba7b975379e10e65",
+      "sourceSha256": "f01a3287878847fcd00d44665b3d8909219746dca6bab7ca59ac75123c902ee5",
+      "bytes": 145640,
+      "sha256": "8a3dbdfc793d647f9a49d143d947105d74f1e9f4b3654e78191cc1f82477458d",
+      "width": 512,
+      "height": 512,
+      "conversion": "Original DDSx DXT5 top mip decoded to RGBA and losslessly encoded as PNG; no resizing or redrawing."
+    },
+    {
+      "id": "back_06",
+      "source": "https://dldata-aws.warthunder.com/production/od/aynpmtmntx43ctpas4gzim6rfvxxlt-ccka.ddsx",
+      "sourceBytes": 67904,
+      "sourceSha1": "70c186bd9363677e6c537825c3650cf44b5bdd73",
+      "sourceSha256": "e6241d7df02e76d2237d8f22df79e94e9e9b21df6927f45807ff703416557fcc",
+      "bytes": 101090,
+      "sha256": "ea38afc28c6bdb5677294868d824360d45fd8dcb172c0721547c75990b49dc02",
+      "width": 512,
+      "height": 512,
+      "conversion": "Original DDSx DXT5 top mip decoded to RGBA and losslessly encoded as PNG; no resizing or redrawing."
+    }
+  ],
+  "rights": "Original War Thunder game decals; rights belong to their respective owners."
+}
